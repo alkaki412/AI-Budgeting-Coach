@@ -1,6 +1,6 @@
 # 💳 AI Budgeting Coach
 ### Control your monthly cash flow in seconds, with no complex Excel sheets
-**مستشار الميزانية الذكي: يحوّل دخلك ومصاريفك إلى خطة مالية واضحة بقاعدة 50/30/20**
+[🇸🇦 العربية](README.ar.md) | 🇬🇧 English
 
 ![Prompt Engineering](https://img.shields.io/badge/Prompt-Engineering-blue) ![Personal Finance](https://img.shields.io/badge/Personal-Finance-gold) ![Works with](https://img.shields.io/badge/Works%20with-ChatGPT%20%7C%20Claude%20%7C%20Gemini-green)
 
